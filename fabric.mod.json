@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "plutvisuals",
+  "version": "1.0.0",
+  "name": "Plut-visuals",
+  "description": "Client-side visuals",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.plut.visuals.PlutVisuals"] },
+  "mixins": ["plutvisuals.mixins.json"],
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
